@@ -20,8 +20,8 @@ dependencies = [
 
 [project.optional-dependencies]
 docs = [
-    "reportlab==5.1.0",
-    "pypdf==7.0.1",
+    "reportlab==5.1.2",
+    "pypdf==7.2.0",
 ]
 
 [tool.setuptools]

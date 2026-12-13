@@ -1,4 +1,4 @@
 --index-url https://pypi.org/simple
 
-reportlab==5.1.0
-pypdf==7.0.1
+reportlab==5.1.2
+pypdf==7.2.0
